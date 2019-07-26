@@ -1,4 +1,4 @@
-# MODULO I2S
+# MÓDULO I2S
 ## Introducción
 El módulo I2S(Integrated Interchip Sound) es un estándar eléctrico de bus serial utilizado para interconectar circuitos de audio digital. El  bus de i2s separa las señales de datos y de reloj, lo que resulta en menores cantidades de fluctuación de la señal que en sistemas que recuperan el reloj de la señal de datos.  El bus I2S consiste de un reloj de bit, una línea de selección de palabra y la línea de datos. El protocolo I2S especifica un tipo de comunicación digital tipo PCM con parámetros bien definidos. Dado que el transmisor y el receptor tienen la misma señal de reloj para la transmisión de datos, el transmisor como maestro, tiene que generar el reloj de bits, señal de selección de palabra y datos.
 ![Diagrama de tiempos](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/I2S_Timing.svg/1920px-I2S_Timing.svg.png)
@@ -38,4 +38,11 @@ guardado nustro tono, siendo así enviando datos hacía nuestro modulo general I
 ![Datapath](https://github.com/maalvareza/Proyecto/blob/master/docs/datapad.png)
 ## Diagrama de Estados
 ![Diagrama de Estados](https://github.com/maalvareza/Proyecto/blob/master/docs/state.png)
+## Arquitectura del Periferico
+Se muestra el diagrama de caja funcional para el SimI2S; este modulo tiene como entrada un dataIn de 32bits
+pero debido a que el procesador máximo maneja datos de 16bits entonces dividimos en dos registros de 16bits,
+i2s_left, i2s_right. la señal load que carga los datos a la fifo, la señal de salida empty y full.
+![Arquitectura del Periferico](https://github.com/maalvareza/Proyecto/blob/master/docs/Periferico.png)
+## Simulaciones 
+![i2S Y Fifo](https://github.com/maalvareza/Proyecto/blob/master/docs/I2S.png)
 
