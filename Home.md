@@ -11,7 +11,7 @@ Como vemos en la figura 1.1 hay tres señales involucradas en el envío de datos
  Para implementar el I2S tuvimos que agregarle un modulo externo (fifo) creando el modulo SimI2S. 
  la fifo cuenta con cuatro entradas , dataIn para los datos que ingresarán de 32bits , rst señal de reset , R para especificar que estamos leyendo los datos y W que nos indica que estamos escribiendo datos en la fifo , esta última va conectada con la salida busy del modulo I2S. Como salidas tenemos full que avisa si la fifo se ha llenado , empty que se encarga de avisar que la fifo esta vacía y  dataOut que son los datos de salida de 32bits pues es paralelo a paralelo.
  Con esto el modulo SimI2S tendría  tres entradas: DataIN, rst, R y  cuatro salidas: full, SD, SCK, WS.
-![Unión I2s-fifo](https://github.com/maalvareza/Proyecto/blob/master/Proyecto/docs/i2sfiffo.jpeg)
+![Unión I2s-fifo](https://github.com/maalvareza/Proyecto/blob/master/docs/i2sfiffo.jpeg)
 
 ## Descripción Funcional
  
@@ -35,5 +35,5 @@ de bajada envie el bit mas significativo
 ### Fifo
 Fifo es el modulo el cual se encarga de tomar y pasar los datos del archivo audio.mem, en el cual tenemos
 guardado nustro tono, siendo así enviando datos hacía nuestro modulo general I2S.
-![Datapath](https://github.com/maalvareza/Proyecto/blob/master/Proyecto/docs/datapad.png)
+![Datapath](https://github.com/maalvareza/Proyecto/blob/master/docs/datapad.png)
 ## Diagrama de Estados
