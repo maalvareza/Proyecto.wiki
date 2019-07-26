@@ -1,7 +1,7 @@
 # MÓDULO I2S
 ## Introducción
 El módulo I2S(Integrated Interchip Sound) es un estándar eléctrico de bus serial utilizado para interconectar circuitos de audio digital. El  bus de i2s separa las señales de datos y de reloj, lo que resulta en menores cantidades de fluctuación de la señal que en sistemas que recuperan el reloj de la señal de datos.  El bus I2S consiste de un reloj de bit, una línea de selección de palabra y la línea de datos. El protocolo I2S especifica un tipo de comunicación digital tipo PCM con parámetros bien definidos. Dado que el transmisor y el receptor tienen la misma señal de reloj para la transmisión de datos, el transmisor como maestro, tiene que generar el reloj de bits, señal de selección de palabra y datos.
-![Diagrama de tiempos](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/I2S_Timing.svg/1920px-I2S_Timing.svg.png)
+![Diagrama de tiempos](https://github.com/maalvareza/Proyecto/blob/master/docs/senal.png)
 
 Como vemos en la figura 1.1 hay tres señales involucradas en el envío de datos de audio. Un reloj de serie SCK , una señal de luz estroboscópica WS que indica si los datos corresponden al canal izquierdo o al canal derecho, y una señal de datos serie SD . Las señales WS y SD están sincronizadas con la señal SCK y cambian en con el flanco de bajad  de SCK . Los datos se envían desde el más significativo primero. 
 
