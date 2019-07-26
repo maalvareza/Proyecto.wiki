@@ -14,7 +14,7 @@ Como vemos en la figura 1.1 hay tres señales involucradas en el envío de datos
 ![Unión I2s-fifo](https://github.com/maalvareza/Proyecto/blob/master/docs/i2sfiffo.jpeg)
 
 ## Descripción Funcional
- 
+ ![Diagrama de Flujo](https://github.com/maalvareza/Proyecto/blob/master/docs/flujo.jpeg)
 
 ## Descripción Estructural 
 ### I2S
@@ -37,3 +37,5 @@ Fifo es el modulo el cual se encarga de tomar y pasar los datos del archivo audi
 guardado nustro tono, siendo así enviando datos hacía nuestro modulo general I2S.
 ![Datapath](https://github.com/maalvareza/Proyecto/blob/master/docs/datapad.png)
 ## Diagrama de Estados
+![Diagrama de Estados](https://github.com/maalvareza/Proyecto/blob/master/docs/state.png)
+
