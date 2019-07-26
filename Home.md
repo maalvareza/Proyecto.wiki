@@ -14,6 +14,7 @@ Como vemos en la figura 1.1 hay tres señales involucradas en el envío de datos
 ![Unión I2s-fifo](https://github.com/maalvareza/Proyecto/blob/master/docs/i2sfiffo.jpeg)
 
 ## Descripción Funcional
+<p align="center">
  ![Diagrama de Flujo](https://github.com/maalvareza/Proyecto/blob/master/docs/flujo.jpeg)
 
 ## Descripción Estructural 
