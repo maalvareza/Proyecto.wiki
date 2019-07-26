@@ -45,4 +45,7 @@ i2s_left, i2s_right. la señal load que carga los datos a la fifo, la señal de 
 ![Arquitectura del Periferico](https://github.com/maalvareza/Proyecto/blob/master/docs/Periferico.png)
 ## Simulaciones 
 ![i2S Y Fifo](https://github.com/maalvareza/Proyecto/blob/master/docs/I2S.png)
-
+![SimI2s](https://github.com/maalvareza/Proyecto/blob/master/docs/SimI2S.png)
+![Fifo](https://github.com/maalvareza/Proyecto/blob/master/docs/fifo.png)
+![Fifo2](https://github.com/maalvareza/Proyecto/blob/master/docs/fifo2.png)
+![J1](https://github.com/maalvareza/Proyecto/blob/master/docs/j1.png)
